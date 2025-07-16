@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sohbet Odası</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🔧 ÜST BAR: Ekran Paylaş + Süre + Tema -->
+  <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px;">
+    <!-- Sol: ekran paylaş ve süre -->
+    <div style="display: flex; gap: 10px; align-items: center;">
+      <button id="share-screen-btn">🖥️ Ekranı Paylaş</button>
+      <div id="call-duration" style="font-weight: bold; font-size: 16px;">Süre: 00:00</div>
+    </div>
+    <!-- Sağ: tema butonu -->
+    <button id="theme-btn">🌙 Koyu Mod</button>
+  </div>
+
+  <!-- 🔲 Ana Konteyner -->
+  <div class="main-container">
+    <!-- 📷 Video Alanı -->
+    <div class="video-grid" id="video-grid"></div>
+
+    <!-- 📋 Sağ Panel: Katılımcılar + Sohbet -->
+    <div class="side-panel">
+      <h2>Katılımcılar (<span id="user-count">0</span>)</h2>
+      <ul id="user-list"></ul>
+
+      <h2>Sohbet</h2>
+      <div id="chat-box"></div>
+      <form id="chat-form">
+        <input type="text" id="chat-input" placeholder="Mesaj yaz..." required />
+        <button type="submit">Gönder</button>
+      </form>
+
+      <div class="controls-bar">
+        <button id="cameraBtn">Kamerayı Kapat</button>
+        <button id="micBtn">Mikrofonu Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 📦 Script Dosyaları -->
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="https://unpkg.com/simple-peer@9.11.1/simplepeer.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
