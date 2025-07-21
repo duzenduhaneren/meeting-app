@@ -1,0 +1,136 @@
+/* 🌗 Tema renkleri */
+:root {
+  --primary: #007bff;
+  --background: #ffffff;
+  --text: #000000;
+  --panel: #f1f1f1;
+}
+
+[data-theme="dark"] {
+  --primary: #00aaff;
+  --background: #121212;
+  --text: #ffffff;
+  --panel: #1f1f1f;
+}
+
+/* 🧱 Genel Yapı */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+/* 📦 Ana Konteyner */
+.main-container {
+  display: flex;
+  flex-direction: row;
+  height: calc(100vh - 60px);
+}
+
+/* 🎥 Video Alanı */
+.video-grid {
+  flex: 1;
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  background-color: black;
+}
+
+.video-container {
+  position: relative;
+  background-color: #000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* 🏷️ Kullanıcı Etiketi */
+.user-label {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* 📋 Sağ Panel */
+.side-panel {
+  width: 300px;
+  background-color: var(--panel);
+  padding: 12px;
+  box-shadow: -2px 0 4px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+}
+
+#chat-box {
+  height: 200px;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 6px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  color: black;
+}
+
+#chat-input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+#chat-form button,
+button {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 6px;
+  margin-right: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#chat-form button:hover,
+button:hover {
+  opacity: 0.85;
+}
+
+.controls-bar {
+  margin-top: 10px;
+}
+
+/* 🎛️ Video grid için responsive sınıflar */
+.grid-1 {
+  grid-template-columns: repeat(1, 1fr);
+}
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* 🎯 Üst bilgi düzeni (gerekirse ayrı tanım) */
+#call-duration {
+  background-color: #222;
+  padding: 4px 10px;
+  border-radius: 5px;
+  color: white;
+}
+
+/* 🌓 Tema butonu */
+#theme-btn {
+  background-color: var(--primary);
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
