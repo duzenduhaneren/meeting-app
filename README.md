@@ -26,7 +26,7 @@ Tunneling (optional): Ngrok
 1) Clone the repo
 bash
 
-git clone https://github.com/atillamrcmk/meeting-app.git
+git clone https://github.com/duzenduhaneren/meeting-app.git
 cd meeting-app
 2) Install dependencies
 bash
@@ -101,6 +101,4 @@ Typing indicators & message timestamps
 
 Persistent rooms with a database
 
-👤 Author
-Atilla (atillamrcmk)
-GitHub: @atillamrcmk
+
